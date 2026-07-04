@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115094750",
+    "project_id": "petshopapp-f6e82",
+    "storage_bucket": "petshopapp-f6e82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115094750:android:2c4535fa5951ac66a1be4f",
+        "android_client_info": {
+          "package_name": "com.example.petshop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFyhk7Nja9P1EgCgvKWiNnd6yg24wPYeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
